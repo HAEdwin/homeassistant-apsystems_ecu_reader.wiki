@@ -60,4 +60,4 @@ The integration provides a diagnostic sensor `sensor.using_cache_counter` that s
 - Historical data integrity is maintained because the ECU itself stores detailed production data that is retrieved once communication is restored
 - Energy sensors (today's production, lifetime energy) will maintain their values during outages, while power sensors will show the last known values with the "using cached data" indicator
 
-When the `binary_sensor.using_cached_data` sensor is `ON` for extended periods, check your network configuration and ECU status. You might have to restart the ECU using an automation and a smart plug (2160). On the ECU-C and ECU-R-Pro restart is automatically initiated by the integration.
+When the `binary_sensor.using_cached_data` sensor is `ON` for extended periods, check your network configuration and ECU status. You might have to restart the ECU using an automation and a smart plug (2160). See the Automation Wiki page on how to do that. On the ECU-C and ECU-R-Pro restart is automatically initiated by the integration.
