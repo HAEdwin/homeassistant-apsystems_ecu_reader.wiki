@@ -66,18 +66,20 @@ This is the easiest method for most users, especially those running Home Assista
 ### Step 5: Verify Installation
 
 In File Editor, verify that your `custom_components/apsystems_ecu_reader/` folder contains these files:
-- __init__.py
-- manifest.json
-- config_flow.py
+- `__init__.py`
+- `manifest.json`
+- `config_flow.py`
 - `coordinator.py`
-- ecu_api.py
-- ecu_helpers.py
-- sensor.py
-- binary_sensor.py
-- switch.py
-- number.py
-- button.py
-- const.py
+- `ecu_api.py`
+- `ecu_helpers.py`
+- `sensor.py`
+- `binary_sensor.py`
+- `switch.py`
+- `number.py`
+- `button.py`
+- `const.py`
+
+When verified continue to the [Final steps](https://github.com/HAEdwin/homeassistant-apsystems_ecu_reader/wiki/Manual-Installation-Guide/_edit#final-steps-both-methods) in this guide.
 
 ---
 
