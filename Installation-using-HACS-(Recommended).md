@@ -1,4 +1,4 @@
-This guide will walk you through installing the APSystems ECU Reader custom integration for Home Assistant using HACS (Home Assistant Community Store).
+This guide will walk you through installing the **APsystems ECU Reader** custom integration for Home Assistant using HACS (Home Assistant Community Store).
 
 ## Prerequisites
 
