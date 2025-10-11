@@ -163,27 +163,6 @@ After successful installation, you should see:
 2. Sensors for power production, energy totals, and inverter status
 3. Diagnostic entities for ECU status and communication
 
-## Troubleshooting
-
-### Integration Not Found
-- Verify all files are in the correct directory: `config/custom_components/apsystems_ecu_reader/`
-- Check that manifest.json exists and contains the correct domain name
-- Restart Home Assistant and clear your browser cache
-
-### File Editor Issues
-- If File Editor shows permission errors, try restarting the add-on
-- Ensure you're uploading files to the correct directory path
-- Check that all required files have been uploaded successfully
-
-### Permission Errors
-- Ensure Home Assistant has read access to all integration files
-- Check file ownership and permissions in your installation
-
-### Connection Issues
-- Verify your ECU IP address is correct and reachable
-- Ensure your ECU is on the same network as Home Assistant
-- Check firewall settings that might block communication
-
 ## Updates
 
 To update the integration:
@@ -198,15 +177,3 @@ To update the integration:
 1. Download the latest version from GitHub
 2. Replace all files in the `custom_components/apsystems_ecu_reader/` directory
 3. Restart Home Assistant
-
-## Support
-
-If you encounter issues:
-
-1. Enable debug logging (see Debug Mode Guide)
-2. Check the Home Assistant logs for error messages
-3. Create an issue on the [GitHub repository](https://github.com/haedwin/homeassistant-apsystems_ecu_reader/issues) with:
-   - Your Home Assistant version
-   - ECU model and firmware version
-   - Relevant log entries (with ECU ID sanitized)
-   - Steps to reproduce the issue
