@@ -6,12 +6,12 @@ Before installing this integration, ensure you have:
 
 1. **Home Assistant** installed and running (version 2023.1 or later recommended)
 2. **HACS** (Home Assistant Community Store) installed and configured
-3. **APSystems ECU device** on your local network
-4. The **IP address** of your APSystems ECU device
+3. **APsystems ECU device** on your local network
+4. The **IP address** of your APsystems ECU device
 
 ## What This Integration Provides
 
-The APSystems ECU Reader integration allows you to monitor your APSystems solar power system directly from Home Assistant. It provides:
+The APsystems ECU Reader integration allows you to monitor your APsystems solar power system directly from Home Assistant. It provides:
 
 - **Real-time monitoring** of inverter power output
 - **Individual inverter status** and performance metrics
@@ -36,13 +36,13 @@ The APSystems ECU Reader integration allows you to monitor your APSystems solar 
 3. Click the **three dots menu** (⋮) in the top right corner
 4. Select **Custom repositories**
 5. Add the following repository:
-   - **Repository URL**: `https://github.com/haedwin/homeassistant-apsystems_ecu_reader`
+   - **Repository URL**: `https://github.com/haedwin/homeassistant-APsystems_ecu_reader`
    - **Category**: `Integration`
 6. Click **ADD**
 
 #### Step 2: Install the Integration
 
-1. In HACS, search for **"APSystems ECU Reader"**
+1. In HACS, search for **"APsystems ECU Reader"**
 2. Click on the integration when it appears
 3. Click **INSTALL**
 4. Select the latest version and click **INSTALL** again
@@ -57,11 +57,11 @@ The APSystems ECU Reader integration allows you to monitor your APSystems solar 
 
 If you prefer to install manually or don't have HACS:
 
-1. Download the latest release from the [GitHub repository](https://github.com/haedwin/homeassistant-apsystems_ecu_reader/releases)
+1. Download the latest release from the [GitHub repository](https://github.com/haedwin/homeassistant-APsystems_ecu_reader/releases)
 2. Extract the contents
-3. Copy the `apsystems_ecu_reader` folder to your Home Assistant `custom_components` directory:
+3. Copy the `APsystems_ecu_reader` folder to your Home Assistant `custom_components` directory:
    ```
-   config/custom_components/apsystems_ecu_reader/
+   config/custom_components/APsystems_ecu_reader/
    ```
 4. Restart Home Assistant
 
@@ -71,7 +71,7 @@ If you prefer to install manually or don't have HACS:
 
 1. Navigate to **Settings** > **Devices & Services**
 2. Click **+ ADD INTEGRATION**
-3. Search for **"APSystems ECU Reader"**
+3. Search for **"APsystems ECU Reader"**
 4. Click on the integration to start configuration
 
 ### Step 2: Configure Connection Settings
@@ -79,7 +79,7 @@ If you prefer to install manually or don't have HACS:
 Fill in the required information:
 
 #### Basic Settings
-- **ECU Host/IP Address**: The IP address of your APSystems ECU device
+- **ECU Host/IP Address**: The IP address of your APsystems ECU device
   - Example: `192.168.1.100`
   - You can find this in your router's device list or ECU web interface
 - **Scan Interval**: How often to poll the ECU for data (in seconds)
@@ -113,7 +113,7 @@ If you want to manage ECU WiFi settings:
 ### Check Device Creation
 
 1. Go to **Settings** > **Devices & Services**
-2. Look for **APSystems ECU Reader** in the integrations list
+2. Look for **APsystems ECU Reader** in the integrations list
 3. Click on it to see your ECU device and connected inverters
 
 ### Verify Entities
@@ -192,7 +192,7 @@ To enable debug logging for troubleshooting:
    logger:
      default: warning
      logs:
-       custom_components.apsystems_ecu_reader: debug
+       custom_components.APsystems_ecu_reader: debug
    ```
 2. Restart Home Assistant
 3. Check **Settings** > **System** > **Logs** for detailed information
@@ -201,7 +201,7 @@ To enable debug logging for troubleshooting:
 
 If you continue to experience issues:
 
-1. Check the [GitHub Issues](https://github.com/haedwin/homeassistant-apsystems_ecu_reader/issues) page
+1. Check the [GitHub Issues](https://github.com/haedwin/homeassistant-APsystems_ecu_reader/issues) page
 2. Review existing issues for similar problems
 3. Create a new issue with:
    - Home Assistant version
@@ -220,7 +220,7 @@ Create energy monitoring dashboards using the provided entities:
 #### Power Production Card
 ```yaml
 type: gauge
-entity: sensor.apsystems_ecu_power
+entity: sensor.APsystems_ecu_power
 name: Solar Power
 min: 0
 max: 3000
@@ -233,7 +233,7 @@ severity:
 #### Daily Energy Card
 ```yaml
 type: statistic
-entity: sensor.apsystems_ecu_energy_today
+entity: sensor.APsystems_ecu_energy_today
 name: Today's Production
 stat_type: max
 period: 5minute
@@ -244,10 +244,10 @@ period: 5minute
 type: grid
 cards:
   - type: entity
-    entity: binary_sensor.apsystems_inverter_1_online
+    entity: binary_sensor.APsystems_inverter_1_online
     name: Inverter 1
   - type: entity
-    entity: sensor.apsystems_inverter_1_power
+    entity: sensor.APsystems_inverter_1_power
     name: Power
 ```
 
@@ -258,7 +258,7 @@ cards:
 alias: "Solar: Low Production Alert"
 trigger:
   - platform: numeric_state
-    entity_id: sensor.apsystems_ecu_power
+    entity_id: sensor.APsystems_ecu_power
     below: 100
     for: "01:00:00"
 condition:
@@ -279,30 +279,18 @@ action:
 ### Via HACS
 1. HACS will notify you when updates are available
 2. Go to HACS > Integrations
-3. Find APSystems ECU Reader and click **UPDATE**
+3. Find APsystems ECU Reader and click **UPDATE**
 4. Restart Home Assistant after the update
 
 ### Manual Updates
 1. Download the latest release
-2. Replace the files in `custom_components/apsystems_ecu_reader/`
+2. Replace the files in `custom_components/APsystems_ecu_reader/`
 3. Restart Home Assistant
 
 ## Uninstallation
 
 1. Remove the integration from **Settings** > **Devices & Services**
 2. Delete entities if prompted
-3. Remove via HACS or delete the `custom_components/apsystems_ecu_reader/` folder
+3. Remove via HACS or delete the `custom_components/APsystems_ecu_reader/` folder
 4. Restart Home Assistant
 5. Clean up any related dashboard cards or automations
-
-## Support
-
-- **Documentation**: [GitHub Repository](https://github.com/haedwin/homeassistant-apsystems_ecu_reader)
-- **Issues**: [GitHub Issues](https://github.com/haedwin/homeassistant-apsystems_ecu_reader/issues)
-- **Discussions**: [Home Assistant Community](https://community.home-assistant.io/)
-
----
-
-**Version**: 2.12.1  
-**Last Updated**: October 2025  
-**Maintainer**: [@haedwin](https://github.com/haedwin)
