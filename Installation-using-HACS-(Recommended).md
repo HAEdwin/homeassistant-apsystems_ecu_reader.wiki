@@ -25,10 +25,6 @@ The APsystems ECU Reader integration allows you to monitor your APsystems solar 
 - **ECU Models**: ECU-R, ECU-R-Pro, ECU-B, ECU-C, ECU-3
 - **Inverter Series**: YC500, YC600, YC1000, DS3, QS1, QT2
 
-## Installation Methods
-
-### Method 1: Install via HACS (Recommended)
-
 #### Step 1: Add Custom Repository
 
 1. Open Home Assistant and navigate to **HACS**
@@ -52,18 +48,6 @@ The APsystems ECU Reader integration allows you to monitor your APsystems solar 
 
 1. Go to **Settings** > **System** > **Restart**
 2. Click **RESTART** and wait for Home Assistant to come back online
-
-### Method 2: Manual Installation
-
-If you prefer to install manually or don't have HACS:
-
-1. Download the latest release from the [GitHub repository](https://github.com/haedwin/homeassistant-APsystems_ecu_reader/releases)
-2. Extract the contents
-3. Copy the `APsystems_ecu_reader` folder to your Home Assistant `custom_components` directory:
-   ```
-   config/custom_components/APsystems_ecu_reader/
-   ```
-4. Restart Home Assistant
 
 ## Configuration
 
