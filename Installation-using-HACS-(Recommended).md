@@ -211,81 +211,12 @@ If you continue to experience issues:
    - Relevant log entries
    - Configuration details (without sensitive information)
 
-## Usage Examples
-
-### Dashboard Cards
-
-Create energy monitoring dashboards using the provided entities:
-
-#### Power Production Card
-```yaml
-type: gauge
-entity: sensor.APsystems_ecu_power
-name: Solar Power
-min: 0
-max: 3000
-severity:
-  green: 0
-  yellow: 1000
-  red: 2500
-```
-
-#### Daily Energy Card
-```yaml
-type: statistic
-entity: sensor.APsystems_ecu_energy_today
-name: Today's Production
-stat_type: max
-period: 5minute
-```
-
-#### Inverter Status Grid
-```yaml
-type: grid
-cards:
-  - type: entity
-    entity: binary_sensor.APsystems_inverter_1_online
-    name: Inverter 1
-  - type: entity
-    entity: sensor.APsystems_inverter_1_power
-    name: Power
-```
-
-### Automations
-
-#### Low Production Alert
-```yaml
-alias: "Solar: Low Production Alert"
-trigger:
-  - platform: numeric_state
-    entity_id: sensor.APsystems_ecu_power
-    below: 100
-    for: "01:00:00"
-condition:
-  - condition: sun
-    after: sunrise
-    after_offset: "02:00:00"
-  - condition: sun
-    before: sunset
-    before_offset: "-02:00:00"
-action:
-  - service: notify.mobile_app
-    data:
-      message: "Solar production is unexpectedly low"
-```
-
 ## Updates
 
-### Via HACS
 1. HACS will notify you when updates are available
 2. Go to HACS > Integrations
 3. Find APsystems ECU Reader and click **UPDATE**
 4. Restart Home Assistant after the update
-
-### Manual Updates
-1. Download the latest release
-2. Replace the files in `custom_components/APsystems_ecu_reader/`
-3. Restart Home Assistant
 
 ## Uninstallation
 
