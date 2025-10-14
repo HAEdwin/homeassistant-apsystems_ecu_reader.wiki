@@ -28,23 +28,10 @@ The APsystems ECU Reader integration allows you to monitor your APsystems solar 
 #### Step 1: Add Custom Repository
 
 1. Open Home Assistant and navigate to **HACS**
-2. Click on **Integrations**
-3. Click the **three dots menu** (⋮) in the top right corner
-4. Select **Custom repositories**
-5. Add the following repository:
-   - **Repository URL**: `https://github.com/haedwin/homeassistant-APsystems_ecu_reader`
-   - **Category**: `Integration`
-6. Click **ADD**
+2. In HACS, search for "APsystems ECU Reader"
+3. Click **Download**
 
-#### Step 2: Install the Integration
-
-1. In HACS, search for **"APsystems ECU Reader"**
-2. Click on the integration when it appears
-3. Click **INSTALL**
-4. Select the latest version and click **INSTALL** again
-5. Wait for the installation to complete
-
-#### Step 3: Restart Home Assistant
+#### Step 2: Restart Home Assistant
 
 1. Go to **Settings** > **System** > **Restart**
 2. Click **RESTART** and wait for Home Assistant to come back online
