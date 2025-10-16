@@ -2,7 +2,7 @@ I collected some automations that might help you.
 
 **Restart ECU-B or ECU-C**
 This automation was build for ECU-B and/or ECU-R (2160) owners who use a smart-plug. 
-When the cache-count is at a certain stage the smart-plug will turn off and turn on the ECU. You can simply copy this YAML script and paste it.
+When the cache-count is at a certain stage the smart-plug will turn off and turn on the ECU. You can simply copy this YAML script and paste it on the page where you started a new automation and adapt the values of the entities.
 
     alias: Reboot ECU-B when needed
     description: ""
@@ -21,7 +21,7 @@ When the cache-count is at a certain stage the smart-plug will turn off and turn
       - action: persistent_notification.create
         metadata: {}
         data:
-          message: ECU-B wordt gereboot
+          message: ECU-B is being restarted
       - delay:
           hours: 0
           minutes: 0
