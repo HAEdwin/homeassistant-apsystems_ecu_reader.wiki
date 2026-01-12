@@ -46,11 +46,21 @@ This automation was build for ECU-R-Pro (2162) owners who have a DSMR entity. It
 
 * Both inverters always get the same power
 
-* Never exceeds 0–500 W
+* Never exceeds 20–500 W
 
 * Automatically reduces output when exporting
 
 This avoids oscillation and works well with real-world meter latency.
+
+### Helper (recommended but optional) Create one helper to store the current target inverter power:
+
+    input_number:
+      inverter_target_power:
+        name: Inverter Target Power
+        min: 20
+        max: 500
+        step: 5
+        unit_of_measurement: W
 
 ### Custom sensor
 
@@ -96,7 +106,7 @@ This avoids oscillation and works well with real-world meter latency.
               - service: input_number.set_value
                 data:
                   entity_id: input_number.inverter_target_power
-                  value: "{{ [current - step, 0] | max }}"
+                  value: "{{ [current - step, 20] | max }}"
 
       # Apply target power equally to both inverters
       - service: number.set_value
