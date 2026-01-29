@@ -19,21 +19,20 @@ This guide summarizes common troubleshooting tips and solutions for users experi
 - Assign a static IP to your ECU in your router’s DHCP settings to prevent IP changes after reboots.
 
 ## 4. ECU Web Interface
-- Try accessing the ECU’s web interface via its IP address in a browser to confirm it is online.
+- Try accessing the ECU’s web interface via its IP address in a browser to confirm it is online (for ECU-R 2162 or ECU-C users only)
 
 ## 5. EMA App/Portal
-- If the ECU is visible and updating in the EMA app/portal but not in Home Assistant, the issue is likely with the integration or local network.
+- If the ECU is visible and updating in the EMA app/portal but not in Home Assistant, the issue is likely with the integrations settings or local network.
 
 ## 6. Integration Setup
 - Double-check the IP address and settings entered in the Home Assistant integration.
-- If you have multiple ECUs, the integration may not support adding more than one at a time.
 
 ## 7. Reboot Devices
-- Restart the ECU, your router, and Home Assistant to clear temporary network issues.
+- Restart the ECU, your router, reload the integration or finally restart Home Assistant to clear temporary network issues.
 
 ## 8. Firmware and Software Versions
 - Ensure your ECU firmware and the integration are up to date.
-- Some issues are specific to certain Home Assistant or integration versions—try downgrading if a recent update caused problems.
+- Some issues are specific to certain Home Assistant or integration versions—try upgrading to the latest version.
 
 ## 9. Logs and Debugging
 - Enable debug logging in Home Assistant for the integration and check for errors in the logs.
