@@ -29,7 +29,7 @@ This guide summarizes common troubleshooting tips and solutions for users experi
 
 ## 7. Reboot Devices
 - Restart the ECU, your router, reload the integration or finally restart Home Assistant to clear temporary network issues.
-- Make sure you are not in a reboot loop when using a smart plug or build in reboot (wait 10 minutes before querying the ECU again).
+- Make sure you are not in a reboot loop when using a smart plug or build-in reboot on ECU-R-Pro (2162) or ECU-C models. Wait 10 minutes before querying the ECU again.
 
 ## 8. Firmware and Software Versions
 - Ensure your ECU firmware and the integration are up to date.
