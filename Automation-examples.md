@@ -37,7 +37,7 @@ When the cache-count is at a certain stage the smart-plug will turn the ECU off 
 
 ## Grid Zero Control
 
-This automation was build for ECU-R-Pro (2162) owners who have a DSMR entity. It consists out of a custom made sensor and an automation but might need some customization to suit your needs because it was not tested yet. What it does:
+This automation was build for ECU-R-Pro (2162) owners who have a DSMR entity. It consists out of a custom made sensor and an automation but might need some customization to suit your needs because it was not fully tested in summer yet. What it does:
 * Runs every 5 seconds
 
 * Keeps grid power between −50 W and +50 W
