@@ -37,7 +37,7 @@ When the cache-count is at a certain stage the smart-plug will turn the ECU off 
 
 ## Grid Zero Control
 
-This automation was build for ECU-R-Pro (2162) owners who have a DSMR entity. It consists out of a custom made sensor and an automation but might need some customization to suit your needs because it was not fully tested in summer yet. What it does:
+This automation was build for ECU-R-Pro (2162) and ECU-C owners who have a DSMR entity. It consists out of a custom made sensor and an automation but might need some customization to suit your needs because it was not fully tested in summer yet. What it does:
 * Runs every 5 seconds
 
 * Keeps grid power between −50 W and +50 W
@@ -51,6 +51,9 @@ This automation was build for ECU-R-Pro (2162) owners who have a DSMR entity. It
 * Automatically reduces output when exporting
 
 This avoids oscillation and works well with real-world meter latency.
+
+**Flash Endurance** 
+For the EZ series microinverters there has been a discussion about the inverter’s lifetime being shortened when using the output_limit setting excessively. APsystems officially confirmed this while also acknowledging that newer hardware versions don’t have this issue, while older ones should be updated at most every 300 seconds. Newer inverters have a serial number starting with Ex701 and thus aren’t at risk of flash wear when setting the output_limit more frequently than every 300 seconds. I don't know if this also counts for the Zigbee based microinverters but I'd recommend updating at most every 300 seconds.
 
 ### Helper (recommended but optional) Create one helper to store the current target inverter power:
 
