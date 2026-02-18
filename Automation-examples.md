@@ -120,3 +120,12 @@ This avoids oscillation and works well with real-world meter latency.
             - number.inverter_{inverter-ID}_maxpwr
             - number.inverter_{inverter-ID}_maxpwr
           value: "{{ states('input_number.inverter_target_power') | int(0) }}"
+
+
+> [!NOTE]
+> To complement this automation solution, there's also a hardware-based solution: connecting a CHINT meter to the ECU's RS485 port.
+> A compatibility table is shown below (info provided by APsystems).
+> ECU-C variants firmware > 1.1.2
+> ECU-R (2160) firmware >= 1.3.6
+> ECU-R-Pro (2162) firmware >= 2.1.11
+> When a CHINT meter is attached the EMA Manager app will detect it from ECUs feedback and enable options to configure the meter.
