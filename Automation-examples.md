@@ -125,7 +125,20 @@ This avoids oscillation and works well with real-world meter latency.
 > [!NOTE]
 > To complement this automation solution, there's also a hardware-based solution: connecting a CHINT meter to the ECU's RS485 port.
 > A compatibility table is shown below (info provided by APsystems).
-> ECU-C variants firmware > 1.1.2
-> ECU-R (2160) firmware >= 1.3.6
-> ECU-R-Pro (2162) firmware >= 2.1.11
-> When a CHINT meter is attached the EMA Manager app will detect it from ECUs feedback and enable options to configure the meter.
+
+ECU Type | Firmware
+-- | --
+ECU-C variants | > 1.1.2
+ECU-R (2160) | >= 1.3.6
+ECU-R-Pro (2162) | >= 2.1.11
+
+When a CHINT meter (table below) is attached to the RS485 port of the ECU, the EMA Manager app will detect it from ECUs feedback and enable options to configure the meter.
+
+Type | Model | Phases
+-- | -- | --
+1101 | DDSU666-5(80)A | Single
+1102 | DDSU666-100A/40mA | Single
+1103 | DDSU666-1.5(6)A | Single (CT ratio configurable)
+1301–1304 | DTSU666 variants | Three-phase
+1305–1306 | DSSU666 variants | Three-phase
+1201–1202 | DTSU666 120/240V variants | Three-phase (US)
