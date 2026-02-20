@@ -5,6 +5,7 @@ This guide summarizes common troubleshooting tips and solutions for users experi
 ---
 
 ## 1. Check Network Connectivity
+- First of all, follow the connection method if you use this integration.
 - Ensure the ECU is powered on and connected to your local network (Ethernet or WiFi).
 - Verify the ECU’s IP address is correct and reachable (try pinging it from another device).
 - For WiFi: Make sure the signal is strong and the ECU is not too far from the router.
