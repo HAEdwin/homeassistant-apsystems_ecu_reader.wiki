@@ -142,3 +142,6 @@ Type | Model | Phases
 1301–1304 | DTSU666 variants | Three-phase
 1305–1306 | DSSU666 variants | Three-phase
 1201–1202 | DTSU666 120/240V variants | Three-phase (US)
+
+USA: [APsystems FileCloud](https://apsystems.filecloudonline.com/url/vebdnuzeneiwnn6s)
+EU: [APsystems FileCloud](https://apsystems.filecloudonline.com/url/muvftuuikzikcf33)
