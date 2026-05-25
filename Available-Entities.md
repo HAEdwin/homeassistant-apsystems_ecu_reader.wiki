@@ -65,7 +65,7 @@ Each inverter has the following sensors:
 | Entity | Description | Range | Default | Compatibility | Notes |
 |--------|-------------|-------|---------|--------------|-------|
 | Inverter X Maxpwr | Maximum power setting per inverter | 20-500 W | 500 W | ECU-R-Pro & ECU-C models only | Configuration entity |
-| ECU  X Maxpwr | controls/limits the reverse power | 0-3 kW | 0 | ECU-C models only | Configuration entity |
+| ECU  X Power Limit | controls/limits the reverse power | 0-3 kW | 0 | ECU-C models only | Configuration entity |
 
 The ECU slider controls/limits the reverse power, the inverter slider limits output power (per channel)
 
