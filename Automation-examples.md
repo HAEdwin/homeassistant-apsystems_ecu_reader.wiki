@@ -1,6 +1,6 @@
 I collected some automations that might help you. The YAML scripts can be copied to the clipboard and simply pasted in the screen where you started a new automation (just press Ctrl+V there). Then you can use the UI of edit the YAML to adapt it to your own entities/devices.
 
-## Restart ECU-B or ECU-C
+## Restart ECU-B or ECU-R
 
 This automation was build for ECU-B and/or ECU-R (2160) owners who use a smart-plug to restart the ECU when it repeatedly refuses connections. 
 When the cache-count is at a certain stage the smart-plug will turn the ECU off and on again after 15 seconds.
